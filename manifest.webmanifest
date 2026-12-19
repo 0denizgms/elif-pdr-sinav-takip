@@ -1,0 +1,19 @@
+{
+  "name": "Elif PDR Sınav Takip",
+  "short_name": "PDR Takip",
+  "description": "Elif Nur Taşdemir için PDR 3. Sınıf Final Sınav Takip ve Akıllı Çalışma Planlayıcısı",
+  "start_url": "./",
+  "display": "standalone",
+  "background_color": "#09090b",
+  "theme_color": "#7c3aed",
+  "orientation": "portrait-primary",
+  "lang": "tr",
+  "icons": [
+    {
+      "src": "./icon.svg",
+      "sizes": "any",
+      "type": "image/svg+xml",
+      "purpose": "any maskable"
+    }
+  ]
+}
